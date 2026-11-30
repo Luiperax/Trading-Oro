@@ -40,5 +40,6 @@
     "solo_compras": false,
     "ema200": 3664.0423
   },
-  "fuente": "dukascopy:XAUUSD"
+  "fuente": "dukascopy:XAUUSD",
+  "registrado": "2026-11-30"
 }
