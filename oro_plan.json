@@ -1,6 +1,8 @@
 {
   "ultimo_plan": "2026-12-02",
-  "avisados": [],
+  "avisados": [
+    "2026-12-02:anulado"
+  ],
   "papel": false,
   "plan": {
     "dia": "2026-12-02",
@@ -38,5 +40,6 @@
     "solo_compras": false,
     "ema200": 3648.6893
   },
-  "fuente": "dukascopy:XAUUSD"
+  "fuente": "dukascopy:XAUUSD",
+  "registrado": "2026-12-02"
 }
