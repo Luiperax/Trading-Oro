@@ -1,45 +1,42 @@
 {
-  "ultimo_plan": "2026-12-15",
-  "avisados": [
-    "2026-12-15:anulado"
-  ],
+  "ultimo_plan": "2026-12-16",
+  "avisados": [],
   "papel": false,
   "plan": {
-    "dia": "2026-12-15",
+    "dia": "2026-12-16",
     "rango": {
-      "alto": 3710.915,
-      "bajo": 3692.395,
-      "desde": "2026-12-15T08:00:00+00:00",
-      "hasta": "2026-12-15T12:00:00+00:00",
+      "alto": 3677.665,
+      "bajo": 3647.729,
+      "desde": "2026-12-16T08:00:00+00:00",
+      "hasta": "2026-12-16T12:00:00+00:00",
       "velas": 5
     },
     "compra": {
-      "entrada": 3710.915,
-      "stop": 3692.395,
-      "objetivo": 3822.035
+      "entrada": 3677.665,
+      "stop": 3647.729,
+      "objetivo": 3857.281000000001
     },
     "venta": {
-      "entrada": 3692.395,
-      "stop": 3710.915,
-      "objetivo": 3581.275
+      "entrada": 3647.729,
+      "stop": 3677.665,
+      "objetivo": 3468.112999999999
     },
-    "sesion_desde": "2026-12-15T13:00:00+00:00",
-    "valido_hasta": "2026-12-15T15:00:00+00:00",
-    "cierre_forzoso": "2026-12-15T21:00:00+00:00",
-    "onzas": 0.40496760259179304,
-    "coste_r": 0.032397408207343444,
+    "sesion_desde": "2026-12-16T13:00:00+00:00",
+    "valido_hasta": "2026-12-16T15:00:00+00:00",
+    "cierre_forzoso": "2026-12-16T21:00:00+00:00",
+    "onzas": 0.25053447354355834,
+    "coste_r": 0.020042757883484665,
     "r_objetivo": 6.0,
     "sesgo": {
-      "direccion": "compra",
-      "cuerpo": 4.800000000000182,
-      "rango": 20.88700000000017
+      "direccion": "venta",
+      "cuerpo": -13.259999999999764,
+      "rango": 18.5949999999998
     },
     "solo_ventas": true,
     "anular_si_rompe_arriba": true,
     "dia_de_empleo": false,
     "solo_compras": false,
-    "ema200": 3714.2006
+    "ema200": 3708.5128
   },
-  "fuente": "dukascopy:XAUUSD",
-  "registrado": "2026-12-15"
+  "fuente": "dukascopy:XAUUSD"
 }
