@@ -1,6 +1,8 @@
 {
   "ultimo_plan": "2026-12-28",
-  "avisados": [],
+  "avisados": [
+    "2026-12-28:cierre"
+  ],
   "papel": false,
   "plan": {
     "dia": "2026-12-28",
