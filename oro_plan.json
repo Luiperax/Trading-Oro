@@ -1,7 +1,8 @@
 {
   "ultimo_plan": "2026-12-29",
   "avisados": [
-    "2026-12-29:break-even"
+    "2026-12-29:break-even",
+    "2026-12-29:cierre"
   ],
   "papel": false,
   "plan": {
@@ -40,5 +41,6 @@
     "solo_compras": false,
     "ema200": 3634.1507
   },
-  "fuente": "dukascopy:XAUUSD"
+  "fuente": "dukascopy:XAUUSD",
+  "registrado": "2026-12-29"
 }
