@@ -1,6 +1,6 @@
 {
   "operaciones_historico": 1375,
-  "operaciones_vivo": 28,
+  "operaciones_vivo": 39,
   "aprendizaje": {
     "operaciones": 1375,
     "anios_fuera_de_muestra": 14,
@@ -20,13 +20,13 @@
     ]
   },
   "vigilancia": {
-    "operaciones_en_vivo": 28,
+    "operaciones_en_vivo": 39,
     "r_op_esperado": 0.0116,
-    "r_op_real": 0.0966,
-    "z": 0.36,
+    "r_op_real": 0.0901,
+    "z": 0.39,
     "acierto_esperado": 0.385,
-    "acierto_real": 0.464,
-    "z_acierto": 0.86,
+    "acierto_real": 0.436,
+    "z_acierto": 0.65,
     "operaciones_para_demostrar_la_ventaja": 71751,
     "alerta": null,
     "veredicto": "compatible con lo medido"
